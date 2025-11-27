@@ -19,6 +19,10 @@ df.loc[len(df.index)] = new_row_loc     # Add new row at next index position usi
 new_row_loc2 = {'Name': 'GF2', 'Age': 30, 'City': 'City2'}
 df.loc[len(df.index)] = new_row_loc2    # Add second new row
 
+# Create another new row (Version 3 row)
+new_row_loc3 = {'Name': 'GF1', 'Age': 22, 'City': 'LDH'}
+df.loc[len(df.index)] = new_row_loc3    # Add third new row
+
 # Create directory 'data' if it does not already exist
 data_dir = 'data'
 os.makedirs(data_dir, exist_ok=True)
